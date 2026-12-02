@@ -14,3 +14,5 @@ Commit(9c46716): Correction du progression.md
 Commit(2afd981): Finnalisation les hébergement + Comment y aller
 
 Commit(d69c76c9): Finalisation de la page d'hébergement
+
+Commit(881a43): Ajoute dans le CSS + Modification sur la page acces.html (Comment y aller)
