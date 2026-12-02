@@ -86,8 +86,21 @@ section:hover{
 .titre{
     display: flex;
     background-color: #FF0000;
-    padding-left: 50vw;
+    padding-left: 48vw;
 }
 .lien-hotel{
     color: black;
+}
+.lieu{
+    display: flex;
+    justify-content: center;
+}
+
+.titre2{
+    display: flex;
+    background-color: red;
+    padding-left: 45vw;
+    height: 10vh;
+    color: aliceblue;
+    align-items: center;
 }
